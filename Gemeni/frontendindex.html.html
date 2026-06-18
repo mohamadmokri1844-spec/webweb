@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MD MOKRI SYSTEM ONLINE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grid-overlay"></div>
+
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">M D . M O K R I    S Y S T E M    O N L I N E</p>
+      <h1>I D E N T I T Y    T R A D I N G    N E T W O R K S    A G E N T</h1>
+      <div class="status-row">
+        <span class="status-dot"></span>
+        <span>SYSTEM ACTIVE</span>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>I D E N T I T Y    P R O F I L E</h2>
+
+      <div class="profile-grid">
+        <div class="profile-card">
+          <p class="label">D E S I G N A T I O N</p>
+          <p class="value">MD MOKRI</p>
+        </div>
+
+        <div class="profile-card">
+          <p class="label">P R I M A R Y    R O L E</p>
+          <p class="value">Trader & Entrepreneur</p>
+        </div>
+      </div>
+
+      <div class="focus-block">
+        <p class="label">O P E R A T I O N A L    F O C U S</p>
+        <p class="body-copy">
+          Active trader in global financial markets. Entrepreneur building systems,
+          networks, and ventures. This interface is private - integrated with a
+          personal AI agent to assist operations and recall context at any time.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel dashboard">
+      <h2>O P E R A T I O N S    D A S H B O A R D</h2>
+
+      <div class="dashboard-grid">
+        <div class="metric-card">
+          <p class="label">M A R K E T    S T A T U S</p>
+          <p class="metric" id="marketStatus">Standby</p>
+        </div>
+
+        <div class="metric-card">
+          <p class="label">A G E N T    S T A T U S</p>
+          <p class="metric" id="agentStatus">Idle</p>
+        </div>
+
+        <div class="metric-card">
+          <p class="label">S E C U R E    C H A N N E L</p>
+          <p class="metric" id="secureChannel">Disconnected</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel agent-panel">
+      <h2>A G E N T    C O N S O L E</h2>
+
+      <div class="agent-layout">
+        <div class="agent-controls">
+          <label for="apiBase" class="label">A P I    B A S E</label>
+          <input id="apiBase" type="text" placeholder="[localhost](http://localhost:3000/api)" />
+
+          <label for="token" class="label">A C C E S S    T O K E N</label>
+          <input id="token" type="password" placeholder="JWT token" />
+
+          <button id="connectBtn">Initialize Secure Session</button>
+        </div>
+
+        <div class="agent-console-box">
+          <label for="agentPrompt" class="label">A G E N T    I N P U T</label>
+          <textarea
+            id="agentPrompt"
+            rows="8"
+            placeholder="Enter operational instruction, market task, or system request..."
+          ></textarea>
+
+          <div class="action-row">
+            <button id="sendPromptBtn">Send To Agent</button>
+            <button id="loadProfileBtn">Load Profile</button>
+          </div>
+
+          <label class="label">A G E N T    O U T P U T</label>
+          <pre id="agentOutput">Awaiting secure initialization...</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
